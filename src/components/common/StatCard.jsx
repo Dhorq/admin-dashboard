@@ -12,8 +12,6 @@ const StatCard = ({ name, icon: Icon, value, color }) => {
         </span>
         <p className="mt-1 text-3xl font-semibold text-gray-100">{value}</p>
       </div>
-
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8"></div>
     </motion.div>
   );
 };
